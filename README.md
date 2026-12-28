@@ -30,7 +30,7 @@ Phase II builds on the foundational AI Agent Engineering Labs (001–008), movin
 | Lab | Topic | Core concepts | Status |
 | --- | --- | --- | --- |
 | [009](./lab009/) | Cryptographically Signed Delegation | Ed25519, trust anchors, audience binding, deterministic serialization | Available |
-| 010 | Delegation Chains & Authority Attenuation | Scope reduction, chain verification, delegation depth | Planned |
+| [010](./lab010/) | Delegation Chains & Authority Attenuation | Scope reduction, chain verification, delegation depth | Available |
 | 011 | Distributed Execution & Fencing Tokens | Worker ownership, stale execution, fencing | Planned |
 | 012 | Tamper-Evident Security Audit Trails | Hash chains, execution receipts, verification | Planned |
 | 013 | Property-Based Security Testing | Hypothesis, generated inputs, security invariants | Planned |
